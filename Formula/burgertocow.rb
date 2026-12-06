@@ -1,37 +1,28 @@
-# This file is generated on every release by the arthur-debert/release
-# rust-cli.yml workflow. DO NOT EDIT by hand — your changes will be
-# overwritten on the next tag.
-#
-# Placeholders are of the form {{NAME}} and substituted by the release
-# workflow via scripts/render-brew-formula.py. The generated output is
-# pushed to the tap repo (HOMEBREW_TAP).
-#
-# Canonical layout: macOS arm64 only (no on_intel under on_macos),
-# Linux x86_64 + aarch64. Add an on_intel block under on_macos and an
-# extra URL/SHA pair if a project needs Intel-mac.
-# Add `on_arm` under on_linux for aarch64-musl, etc.
+# Generated on every release by burgertocow's scripts/release/render-formula
+# from scripts/release/homebrew-formula.rb.tmpl. DO NOT EDIT by hand — your
+# changes will be overwritten by the next release.
 
 class Burgertocow < Formula
   desc "CLI for burgertocow: reverse-engineers diffs on rendered minijinja templates"
   homepage "https://github.com/arthur-debert/burgertocow"
-  version "0.4.0"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/arthur-debert/burgertocow/releases/download/v0.4.0/burgertocow-aarch64-apple-darwin.tar.gz"
-      sha256 "850c98f851d75687d2cd2be8f3b35ae76227ebe13eccbfd7010c43fc1b98a31a"
+      url "https://github.com/arthur-debert/burgertocow/releases/download/v0.4.2/burgertocow-aarch64-apple-darwin.tar.gz"
+      sha256 "f2204ab1b6d235acacdd4376a5b550452b64a8f17d735ff31ad74294d38ad2e9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/arthur-debert/burgertocow/releases/download/v0.4.0/burgertocow-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2a35d4b0d3a93b8aaed435a7b769b9177f670db36807b0061760218067ade634"
+      url "https://github.com/arthur-debert/burgertocow/releases/download/v0.4.2/burgertocow-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c64b821a87d8708e829528c50fcf5c390fdc3442c3e75861b2c151af7a8aeb72"
     end
     on_arm do
-      url "https://github.com/arthur-debert/burgertocow/releases/download/v0.4.0/burgertocow-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "885d9ac672d665666c922d3d06e04da86069e79c6084cc8d400769f24f02ebec"
+      url "https://github.com/arthur-debert/burgertocow/releases/download/v0.4.2/burgertocow-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b14153294c9d62bd0a722438b945a1070f51ee69f7832a6bbe3facb884289945"
     end
   end
 
